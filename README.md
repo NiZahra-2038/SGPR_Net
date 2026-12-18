@@ -12,7 +12,8 @@ Research implementation for reproducing SGPR-Net, a paired low-light image resto
 - `notebooks/03_component_ablation.ipynb`: structural input, agreement, context and progressive reconstruction ablations; direct refinement bypass.
 - `notebooks/04_qualitative_seed42.ipynb`: qualitative component comparisons and error maps.
 - `notebooks/05_qualitative_seeds123_3407.ipynb`: matched five-scene comparison grids for the other two trained seeds.
-- `data/`: exact audited split archive, image index, frozen numerical scores filtered to the five manuscript comparators and recorded upstream repository metadata. No source images, model checkpoints, or third-party code are bundled.
+- `data/`: exact audited split archive, image index, frozen numerical scores filtered to the five manuscript comparators and recorded upstream repository metadata. No source images or third-party code are bundled in this directory.
+- `checkpoints/`: validation-selected contextual backbone and regional-refinement checkpoint pairs for seeds 42, 123 and 3407; includes SHA-256 checksums and provenance.
 - `scripts/`: workspace preparation, split/score verification and native-size comparator rescoring.
 
 ## Installation and standalone inference
@@ -29,15 +30,15 @@ python -m unittest discover -s tests
 
 The original qualitative CPU replay used PyTorch 2.14.1; the exact CUDA runtime can affect reproducibility. The dependency list is a compatibility starting point, not a fully locked environment.
 
-Use existing **trusted** weights from the corresponding seed's contextual and regional-refinement checkpoints:
+Use the published **trusted** checkpoint pair for any one of the three seeds:
 
 ```bash
 python -m sgpr.infer --input low.png --output enhanced.png \
-  --backbone /path/to/seed_42/stage_3/best.pt \
-  --refiner /path/to/seed_42/stage_4/best.pt --device cpu
+  --backbone checkpoints/seed_42/backbone.pt \
+  --refiner checkpoints/seed_42/refiner.pt --device cpu
 ```
 
-The final model preserves input resolution, and does not use paired reference images at inference. No weights are bundled; train them using Notebook 01 or obtain them from the authors.
+The final model preserves input resolution, and does not use paired reference images at inference. The published checkpoint pairs are the exact validation-selected files used for the qualitative replay. See [`checkpoints/README.md`](checkpoints/README.md) for integrity checks. The remaining intermediate training and ablation checkpoints are not bundled; regenerate them with the notebooks for a complete training replay.
 
 ## Reproducing the study in Google Colab
 

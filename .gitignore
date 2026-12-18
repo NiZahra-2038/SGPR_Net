@@ -1,6 +1,14 @@
 __pycache__/
 *.py[cod]
-.ipynb_checkpoints/
+.ipynb_checkpoints/*
+!checkpoints/README.md
+!checkpoints/SHA256SUMS
+!checkpoints/seed_42/
+!checkpoints/seed_123/
+!checkpoints/seed_3407/
+checkpoints/seed_*/*
+!checkpoints/seed_*/backbone.pt
+!checkpoints/seed_*/refiner.pt
 .venv/
 .env
 *.pt
