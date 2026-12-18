@@ -1,0 +1,18 @@
+{
+  "backbone_sha256": "1062dc7cb08cbcbcc92b1c751827dfd485cc3aa7a06f1adfea2bb7005b73e373",
+  "head_sha256": "977f799fb5d51d3a55a4d7b1cd9de1acd3afdd2c78cccef2bfead7bf3ce90212",
+  "index_sha256": "076877e6188eb9a5d6737ca187fed27d1e2a6c885e4a9fbd16619f526b5b2857",
+  "epoch": 20,
+  "arm": "B_regional",
+  "mode": "cached Stage I v4 + ARIR",
+  "reference_assisted": false,
+  "original_historical_scores_sha256": "7bb3bee869512ad7b1e330c9906a53f1a549695e8297a6e3f579766816aff5df",
+  "published_filtered_scores_sha256": "96b5f9973d78693198d9aeea35f276e1ce4bc5dc1afde795793030ef403f88b1",
+  "published_comparators": [
+    "HVI-CIDNet",
+    "MambaLLIE",
+    "Multinex",
+    "Retinexformer",
+    "SNR-Aware"
+  ]
+}

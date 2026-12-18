@@ -1,0 +1,14 @@
+{
+  "repo": "albrateanu/multinex",
+  "commit": "e15790a963935569fff1ba6a8b0d33a791765749",
+  "weights": [
+    "pretrained_weights/Multinex_LOL-v2-synthetic.pth",
+    "pretrained_weights/Multinex_LOL-v2-real.pth",
+    "pretrained_weights/Multinex_dagger_NoRef.pth",
+    "pretrained_weights/Multinex-Nano_LOL-v2-real.pth",
+    "pretrained_weights/Multinex-Nano_LOL-v2-synthetic.pth",
+    "pretrained_weights/Multinex-Nano_LOL-v1.pth",
+    "pretrained_weights/Multinex_LOL-v1.pth",
+    "pretrained_weights/Multinex-Nano_dagger_NoRef.pth"
+  ]
+}

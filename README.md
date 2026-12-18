@@ -12,8 +12,7 @@ Research implementation for reproducing SGPR-Net, a paired low-light image resto
 - `notebooks/03_component_ablation.ipynb`: structural input, agreement, context and progressive reconstruction ablations; direct refinement bypass.
 - `notebooks/04_qualitative_seed42.ipynb`: qualitative component comparisons and error maps.
 - `notebooks/05_qualitative_seeds123_3407.ipynb`: matched five-scene comparison grids for the other two trained seeds.
-- `notebooks/legacy_earlier_benchmark.ipynb`: earlier benchmark source for provenance only; not the final training workflow.
-- `data/`: exact audited split archive, image index, frozen historical numerical comparator scores and recorded upstream repository metadata. No source images, model checkpoints, or third-party code are bundled.
+- `data/`: exact audited split archive, image index, frozen numerical scores filtered to the five manuscript comparators and recorded upstream repository metadata. No source images, model checkpoints, or third-party code are bundled.
 - `scripts/`: workspace preparation, split/score verification and native-size comparator rescoring.
 
 ## Installation and standalone inference
@@ -73,7 +72,7 @@ Backbone patch/context size 128, refinement grid 16, correction limit 0.35, seed
 
 ## Comparator provenance
 
-The archived comparator records contain numerical metrics for the original reserved set. The paper's main comparisons use SNR-Aware, Retinexformer, MambaLLIE, HVI-CIDNet and Multinex. See `data/comparators/` for recorded upstream repository/commit identifiers; these repositories and their weights remain separately licensed. Historical records also contain auxiliary methods and older SGPR variants, which are not the main comparison. To redo the upstream inferences, follow the original repositories' instructions and preserve native-resolution RGB arrays as `<prediction-root>/<model>/<id>.npy`; use `python -m scripts.score_comparators` to rescore. Those arrays and exact selected upstream weight files are not bundled. The main benchmark can reuse the frozen table without recreating the legacy models. Some optional comparative visual panels require those cached arrays.
+The archived comparator records contain numerical metrics for the original reserved set. The paper's main comparisons use SNR-Aware, Retinexformer, MambaLLIE, HVI-CIDNet and Multinex. See `data/comparators/` for recorded upstream repository/commit identifiers; these repositories and their weights remain separately licensed. The archived published score file is restricted to exactly these five methods (1,325 reserved-image rows); provenance records the source and filtered file hashes. To redo the upstream inferences, follow the original repositories' instructions and preserve native-resolution RGB arrays as `<prediction-root>/<model>/<id>.npy`; use `python -m scripts.score_comparators` to rescore. Those arrays and exact selected upstream weight files are not bundled. The main benchmark can reuse the frozen table without recreating the legacy models. Some optional comparative visual panels require those cached arrays.
 
 ## Citation and permissions
 

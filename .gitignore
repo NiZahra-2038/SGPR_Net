@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+weights/
+checkpoints/
+outputs/
+runs/
+Image_Datasets/
+New_LLIE_Research/
