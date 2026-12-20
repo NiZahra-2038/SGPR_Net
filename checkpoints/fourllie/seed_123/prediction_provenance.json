@@ -1,0 +1,41 @@
+{
+  "method": "FourLLIE",
+  "seed": 123,
+  "manifest": "8c9c78f100084ce3c130d2dfa885770a691d1d61c9e2c7acf6fe27a80a592ad1",
+  "checkpoint_sha256": "72adec105868f6e3bd50484f7c5e337e718bd13c5ea0e5837616d8c1a0fdaa57",
+  "checkpoint_selection": "validation_macro_psnr",
+  "training": "official_architecture_random_init_adapted_trainer",
+  "prediction_format": "npz_float_rgb",
+  "training_updates": 9600,
+  "official_commit": "e569901585a0e445f3be5a0562b2a41562099b77",
+  "training_config": {
+    "protocol": "three_seed_comparator_extension_v1",
+    "method": "FourLLIE",
+    "seed": 123,
+    "epochs": 60,
+    "steps": 160,
+    "batch": 8,
+    "microbatch": 2,
+    "patch": 128,
+    "input_policy": "128 patch",
+    "manifest": "8c9c78f100084ce3c130d2dfa885770a691d1d61c9e2c7acf6fe27a80a592ad1",
+    "commit": "e569901585a0e445f3be5a0562b2a41562099b77",
+    "settings": {
+      "lr": 0.0001,
+      "betas": [
+        0.9,
+        0.99
+      ],
+      "wd": 0.0,
+      "pad": 1,
+      "clip": 0.01,
+      "amp": false,
+      "loss": "official summed RGB MSE + .01 amplitude MSE + .1 VGG; gradient clip .01"
+    },
+    "source": "https://github.com/wangchx67/FourLLIE.git",
+    "selection": "validation_macro_psnr",
+    "torch_version": "2.14.1+cu130"
+  },
+  "summary_sha256": "f1bfc6a10f3decf9d43fe328ba30ba68045b82abec60d2bac713938a8e6c3481",
+  "per_image_sha256": "124db6b7079a8cdad7f4fe7c47ecca9979e1cf5556bd2f948e287c3470e02760"
+}

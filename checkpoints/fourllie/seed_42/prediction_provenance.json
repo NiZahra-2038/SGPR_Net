@@ -1,0 +1,40 @@
+{
+  "method": "FourLLIE",
+  "seed": 42,
+  "manifest": "8c9c78f100084ce3c130d2dfa885770a691d1d61c9e2c7acf6fe27a80a592ad1",
+  "checkpoint_sha256": "5d9b6f8efba7e206bbeb181c0b1f7eef1ee52e546e9ae6b5c7fcad3d4ead1ccc",
+  "checkpoint_selection": "validation_macro_psnr",
+  "training": "official_architecture_random_init_adapted_trainer",
+  "prediction_format": "npz_float_rgb",
+  "training_updates": 9600,
+  "official_commit": "e569901585a0e445f3be5a0562b2a41562099b77",
+  "training_config": {
+    "protocol": "controlled_comparators_v2",
+    "method": "FourLLIE",
+    "seed": 42,
+    "epochs": 60,
+    "steps": 160,
+    "batch": 8,
+    "microbatch": 2,
+    "patch": 128,
+    "manifest": "8c9c78f100084ce3c130d2dfa885770a691d1d61c9e2c7acf6fe27a80a592ad1",
+    "commit": "e569901585a0e445f3be5a0562b2a41562099b77",
+    "settings": {
+      "lr": 0.0001,
+      "betas": [
+        0.9,
+        0.99
+      ],
+      "wd": 0.0,
+      "pad": 1,
+      "clip": 0.01,
+      "amp": false,
+      "loss": "official summed RGB MSE + .01 amplitude MSE + .1 VGG; gradient clip .01"
+    },
+    "source": "https://github.com/wangchx67/FourLLIE.git",
+    "selection": "validation_macro_psnr",
+    "torch_version": "2.14.1+cu130"
+  },
+  "summary_sha256": "59bb196ac1aa76b954bf1df92f11b9f70cd246af1d9e021b4bd02c71069667a7",
+  "per_image_sha256": "619fd399814dc02b26317881eaa7f6c1dfa0a67fbd169be6f7b7082f35edd000"
+}
