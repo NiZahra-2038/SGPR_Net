@@ -1,0 +1,32 @@
+{
+  "alpha": 0.35,
+  "arms": {
+    "uncentered_output_centered_target": [
+      false,
+      false
+    ],
+    "uncentered_output_mean_restored_target": [
+      false,
+      true
+    ]
+  },
+  "base_sha": "86bf32b2d024a46080fc0e3254a782257213f8571c906bd551fa2f0d148a8847",
+  "batch": 32,
+  "cuda": "13.0",
+  "device": "cuda",
+  "epochs": 20,
+  "hardware": "Tesla T4",
+  "lr": 0.0003,
+  "manifest": "8c9c78f100084ce3c130d2dfa885770a691d1d61c9e2c7acf6fe27a80a592ad1",
+  "original_head_sha": "e8a11a890bd29d16c0cf1bfd64140d4fb8582c13a9d57703ded806cd259d0167",
+  "protocol": "sgpr_final_validation_v1",
+  "scale": 0.175,
+  "seed": 123,
+  "steps": 80,
+  "study": "target_centering",
+  "target": "centered pooled RGB residual; mean-restored = centered target + native mean",
+  "threads": 4,
+  "torch": "2.14.1+cu130",
+  "tv": 0.01,
+  "weight_decay": 0.0001
+}

@@ -1,0 +1,46 @@
+{
+  "checkpoint_sha": {
+    "uncentered_output_centered_target": "27e153cad137f1f2877e834b32398057bff7f0f90d836f01e4fbb9dbd1aab429",
+    "uncentered_output_mean_restored_target": "1968cc349f8b30005021a243ae934b5426a98c0fc85c9e3782d2fdf10040b18a"
+  },
+  "config": {
+    "alpha": 0.35,
+    "arms": {
+      "uncentered_output_centered_target": [
+        false,
+        false
+      ],
+      "uncentered_output_mean_restored_target": [
+        false,
+        true
+      ]
+    },
+    "base_sha": "1929ea40d6100c5560c9980401148cf969e331c83b63f089693bc30a05e945f1",
+    "batch": 32,
+    "cuda": "13.0",
+    "device": "cuda",
+    "epochs": 20,
+    "hardware": "Tesla T4",
+    "lr": 0.0003,
+    "manifest": "8c9c78f100084ce3c130d2dfa885770a691d1d61c9e2c7acf6fe27a80a592ad1",
+    "original_head_sha": "6942701de0debf6d2163c0a0a0d35f0acddcac5fbff7638d3450637eb3e04cfb",
+    "protocol": "sgpr_final_validation_v1",
+    "scale": 0.175,
+    "seed": 3407,
+    "steps": 80,
+    "study": "target_centering",
+    "target": "centered pooled RGB residual; mean-restored = centered target + native mean",
+    "threads": 4,
+    "torch": "2.14.1+cu130",
+    "tv": 0.01,
+    "weight_decay": 0.0001
+  },
+  "selected_epoch": {
+    "uncentered_output_centered_target": 16,
+    "uncentered_output_mean_restored_target": 19
+  },
+  "val_macro_psnr": {
+    "uncentered_output_centered_target": 19.84218341524764,
+    "uncentered_output_mean_restored_target": 19.603943621513384
+  }
+}

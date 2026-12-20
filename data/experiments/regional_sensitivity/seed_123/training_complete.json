@@ -1,0 +1,78 @@
+{
+  "checkpoint_sha": {
+    "grid16_alpha0175": "a27ae2d2cb356b04e162147440728bbea084d8ae3ec7a1159c83b752bb75973c",
+    "grid16_alpha070": "4bb5ea8c1adaf6fda6a02b694a8b375310014fa45944b39cd1ebbb72a8420200",
+    "grid4_alpha035": "f9bb38a46200ada8eab0a14e6dfa5375517a895cefea2a14ec7988794a99f764",
+    "grid8_alpha035": "ddcdc59f5202e5c8d2165566c4539d7ccb5e2d56bcefaea681406074fda3b787"
+  },
+  "config": {
+    "arms": {
+      "grid16_alpha0175": [
+        16,
+        0.175
+      ],
+      "grid16_alpha035": [
+        16,
+        0.35
+      ],
+      "grid16_alpha070": [
+        16,
+        0.7
+      ],
+      "grid4_alpha035": [
+        4,
+        0.35
+      ],
+      "grid8_alpha035": [
+        8,
+        0.35
+      ]
+    },
+    "backbone": "86bf32b2d024a46080fc0e3254a782257213f8571c906bd551fa2f0d148a8847",
+    "batch": 32,
+    "control": {
+      "epoch": 17,
+      "path": "/content/drive/MyDrive/New_LLIE_Research/SGPR_Regional_Constraint_Ablation_v1/seed_123/bounded_centered_best.pt",
+      "runtime": {
+        "cuda": "13.0",
+        "device": "cuda",
+        "hardware": "Tesla T4",
+        "torch": "2.14.1+cu130"
+      },
+      "sha": "a2fba190ee6f61203295cae9cfebdffdb1049470eeb78c348e0ded912a6ee174",
+      "val_macro_psnr": 19.839326237761327
+    },
+    "cuda": "13.0",
+    "device": "cuda",
+    "epochs": 20,
+    "fresh_arms": [
+      "grid4_alpha035",
+      "grid8_alpha035",
+      "grid16_alpha0175",
+      "grid16_alpha070"
+    ],
+    "hardware": "Tesla T4",
+    "lr": 0.0003,
+    "manifest": "8c9c78f100084ce3c130d2dfa885770a691d1d61c9e2c7acf6fe27a80a592ad1",
+    "original_head": "e8a11a890bd29d16c0cf1bfd64140d4fb8582c13a9d57703ded806cd259d0167",
+    "protocol": "regional_grid_alpha_sensitivity_v1",
+    "seed": 123,
+    "steps": 80,
+    "target": "original centered pooled targets; hierarchical avg pooling for 4/8",
+    "torch": "2.14.1+cu130",
+    "tv": "0.01 * grid/16",
+    "weight_decay": 0.0001
+  },
+  "selected_epoch": {
+    "grid16_alpha0175": 20,
+    "grid16_alpha070": 18,
+    "grid4_alpha035": 18,
+    "grid8_alpha035": 18
+  },
+  "val_macro_psnr": {
+    "grid16_alpha0175": 19.81346217009471,
+    "grid16_alpha070": 19.843163714827845,
+    "grid4_alpha035": 19.584360319633042,
+    "grid8_alpha035": 19.726219755497105
+  }
+}

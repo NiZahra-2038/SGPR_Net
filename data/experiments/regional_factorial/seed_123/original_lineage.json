@@ -1,0 +1,30 @@
+[
+  {
+    "epoch": 58,
+    "path": "/content/drive/MyDrive/New_LLIE_Research/SGPR_Staged_Reproduction_v1/seed_123/stage_1/best.pt",
+    "score": 18.102916140601625,
+    "sha": "409586d77d6b5d9f0034ccdb9bab1ac9d9c7517b734b911cc422799201a5a559",
+    "stage": 1
+  },
+  {
+    "epoch": 0,
+    "path": "/content/drive/MyDrive/New_LLIE_Research/SGPR_Staged_Reproduction_v1/seed_123/stage_2/best.pt",
+    "score": 18.102916140601625,
+    "sha": "d3f37589fbfb2752a10f47b896deba623fbf47a0c1f0faefd732748077bb0a64",
+    "stage": 2
+  },
+  {
+    "epoch": 8,
+    "path": "/content/drive/MyDrive/New_LLIE_Research/SGPR_Staged_Reproduction_v1/seed_123/stage_3/best.pt",
+    "score": 19.309513240878264,
+    "sha": "86bf32b2d024a46080fc0e3254a782257213f8571c906bd551fa2f0d148a8847",
+    "stage": 3
+  },
+  {
+    "epoch": 17,
+    "path": "/content/drive/MyDrive/New_LLIE_Research/SGPR_Staged_Reproduction_v1/seed_123/stage_4/best.pt",
+    "score": 19.83860204714886,
+    "sha": "e8a11a890bd29d16c0cf1bfd64140d4fb8582c13a9d57703ded806cd259d0167",
+    "stage": 4
+  }
+]

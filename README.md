@@ -1,6 +1,6 @@
 # SGPR-Net
 
-**Progressive Low-Light Image Enhancement with Structural Guidance and Regional Refinement**
+**Adaptive Regional Refinement for Structure-Guided Low-Light Image Enhancement**
 
 Research implementation for reproducing SGPR-Net, a paired low-light image restoration network integrating multiscale directional features, learned structural agreement, spatially aligned context, progressive residual reconstruction and adaptive regional refinement.
 
@@ -39,7 +39,7 @@ python -m sgpr.infer --input low.png --output enhanced.png \
   --refiner checkpoints/seed_42/refiner.pt --device cpu
 ```
 
-The final model preserves input resolution, and does not use paired reference images at inference. The published checkpoint pairs are the exact validation-selected files used for the qualitative replay. See [`checkpoints/README.md`](checkpoints/README.md) for integrity checks. The remaining intermediate training and ablation checkpoints are not bundled; regenerate them with the notebooks for a complete training replay.
+The final model preserves input resolution, and does not use paired reference images at inference. The published checkpoint pairs are the exact validation-selected files used for the qualitative replay. See [`checkpoints/README.md`](checkpoints/README.md) for integrity checks. Intermediate backbone-training and architectural-ablation checkpoints are not bundled. The additional regional-validation heads are bundled under `checkpoints/experiments/`; regenerate the complete training lineage with the notebooks for a full training replay.
 
 ## Reproducing the study in Google Colab
 
@@ -102,6 +102,36 @@ Mean macro SSIM: FourLLIE 0.667155; SGPR-Net 0.695974. The scene- and seed-paire
 - [Colab evaluation](notebooks/06_fourllie_evaluation.ipynb) — native-resolution replay using the official source, without retraining.
 - `python scripts/verify_fourllie.py` verifies saved scores and checkpoint hashes without GPU or source images.
 - `python data/comparators/fourllie/paired_fourllie.py` recomputes the paired interval from the archived values.
+
+## Additional regional refinement validation (Tables 8–18 in the final manuscript)
+
+The original SGPR-Net and six-comparator benchmark are unchanged. These experiments examine the regional correction independently of the backbone; all use the original audited train/validation/reserved partitions and seeds 42, 123 and 3407.
+
+| Study | New validation-selected heads | Notebook |
+|---|---:|---|
+| Boundedness/centering factorial | 12 | [07](notebooks/07_regional_constraint_ablation.ipynb) |
+| Grid and correction-limit sensitivity | 12 | [08](notebooks/08_regional_grid_alpha_sensitivity.ipynb) |
+| Target centering | 6 | [09](notebooks/09_unified_final_validation.ipynb) |
+| Cross-backbone transfer and refitting | 3 | [09](notebooks/09_unified_final_validation.ipynb) |
+| Complexity profiling (T4, FP32, three resolutions) | 0 | [09](notebooks/09_unified_final_validation.ipynb) |
+
+The regional constraint and sensitivity configurations freeze the original SGPR backbone. Target centering compares matched uncentered bounded outputs under centered versus mean-restored targets. Direct FourLLIE transfer reuses the original corresponding SGPR head; the refitted variant learns a new head on frozen FourLLIE predictions. The three original full models are not replaced.
+
+The archived cross-backbone macro PSNR gains are +0.2540 dB for direct transfer and +0.3286 dB for refitting; their descriptive paired 95% bootstrap intervals are [0.1954, 0.3155] and [0.2077, 0.4657] dB. Refitting versus direct transfer remains uncertain. Profiling counts only convolutional/linear MACs and uses the recorded Tesla T4 environment; it is not a complete FLOP count.
+
+- [Experimental data, training provenance and CPU verification](data/experiments/README.md)
+- [All 33 selected experimental head checkpoints and checksums](checkpoints/experiments/README.md)
+
+From the repository root, verify the new assets without GPU or dataset access:
+
+```bash
+python scripts/verify_validation_checkpoints.py
+python data/experiments/regional_factorial/verify_factorial.py
+python data/experiments/regional_sensitivity/verify_sensitivity.py
+python data/experiments/final_validation/verify_final.py
+```
+
+For model reproduction, run Notebooks 07–09 in the documented order after the original training and evaluation runs. Their checkpoint lineage checks refer to the original Colab/Drive run directory and require the complete predecessor records, not just the published final backbone/refiner files. The provided checkpoint files are exact validation-selected research outputs rather than independent pretrained full restoration models. Optimizer-resume states, dataset images and cached predictions are not published.
 
 ## Citation and permissions
 

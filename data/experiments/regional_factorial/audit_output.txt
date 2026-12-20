@@ -1,0 +1,56 @@
+original_regional old archive max abs score diff {'psnr': 1.2376883979925424e-06, 'ssim': 2.700000000244174e-07, 'mse': 7.450580603862722e-09, 'ambe': 1.490116120009266e-07, 'entropy': 9.382756005038573e-06, 'gradient_mae': 1.4901161207725444e-08, 'flat_gradient': 2.7939677012950304e-09}
+backbone old archive max abs score diff {'psnr': 1.0769895695261766e-06, 'ssim': 3.599999999215342e-07, 'mse': 7.450580603862722e-09, 'ambe': 1.788139342984163e-07, 'entropy': 7.5253293454480286e-06, 'gradient_mae': 1.4901161207725444e-08, 'flat_gradient': 3.725290298461914e-09}
+All five CSVs agree.
+DATASET PSNR means
+arm                backbone  bounded_centered  bounded_uncentered  linear_centered  linear_uncentered  original_regional
+dataset                                                                                                                 
+LOL_v1            18.183774         18.805416           18.790590        18.804908          18.794594          18.804963
+LOL_v2_Real       19.133904         19.798108           19.799891        19.776958          19.790417          19.798199
+LOL_v2_Synthetic  19.576586         20.205738           20.237613        20.188628          20.227589          20.204939
+LSRW_Huawei       19.109651         19.610829           19.621314        19.607747          19.617922          19.611732
+LSRW_Nikon        16.831866         17.111981           17.140442        17.104914          17.134167          17.109752
+MACRO DIAGNOSTICS
+                    correction_abs  correction_max  correction_mean  clipping_fraction
+arm                                                                                   
+backbone                  0.000000        0.000000     0.000000e+00           0.000000
+bounded_centered          0.025677        0.082768     4.718796e-12           0.002203
+bounded_uncentered        0.024004        0.077396    -1.046914e-03           0.001424
+linear_centered           0.025181        0.085508    -2.042859e-11           0.002327
+linear_uncentered         0.023377        0.080203    -6.486590e-04           0.001409
+original_regional         0.025663        0.082758     1.742836e-11           0.002197
+MAX OBSERVED
+                   correction_max           correction_mean               clipping_fraction          
+                              min       max             min           max               min       max
+arm                                                                                                  
+backbone                 0.000000  0.000000    0.000000e+00  0.000000e+00               0.0  0.000000
+bounded_centered         0.031748  0.162090   -1.655685e-09  2.302436e-09               0.0  0.186792
+bounded_uncentered       0.028114  0.154995   -1.698498e-02  1.869642e-02               0.0  0.104748
+linear_centered          0.031142  0.240632   -1.567381e-09  2.328306e-09               0.0  0.173240
+linear_uncentered        0.027911  0.210395   -1.880341e-02  1.496643e-02               0.0  0.100360
+original_regional        0.031532  0.161894   -1.202958e-09  2.017866e-09               0.0  0.186740
+IMAGE gain counts
+original_regional backbone {'psnr': 721, 'ssim': 628} of 795
+bounded_centered backbone {'psnr': 719, 'ssim': 627} of 795
+bounded_uncentered backbone {'psnr': 689, 'ssim': 611} of 795
+bounded_uncentered bounded_centered {'psnr': 422, 'ssim': 411} of 795
+linear_centered backbone {'psnr': 724, 'ssim': 610} of 795
+linear_centered bounded_centered {'psnr': 389, 'ssim': 348} of 795
+linear_uncentered backbone {'psnr': 682, 'ssim': 611} of 795
+linear_uncentered bounded_centered {'psnr': 425, 'ssim': 415} of 795
+FACTORIAL DATASET CONTRASTS
+                  bound_effect_centered  bound_effect_uncentered  center_effect_bounded  center_effect_linear  interaction  regional_gain  original_vs_retrained
+dataset                                                                                                                                                         
+LOL_v1                         0.000509                -0.004005               0.014827              0.010313     0.004513       0.621642              -0.000454
+LOL_v2_Real                    0.021149                 0.009474              -0.001784             -0.013459     0.011675       0.664203               0.000091
+LOL_v2_Synthetic               0.017110                 0.010023              -0.031874             -0.038961     0.007087       0.629152              -0.000799
+LSRW_Huawei                    0.003082                 0.003392              -0.010485             -0.010175    -0.000310       0.501178               0.000903
+LSRW_Nikon                     0.007067                 0.006275              -0.028461             -0.029253     0.000791       0.280115              -0.002229
+MACRO                          0.009783                 0.005032              -0.011555             -0.016307     0.004751       0.539258              -0.000497
+BOOTSTRAPS
+bound_centered 0.0097833837100927 [-0.00461361  0.03000574]
+bound_uncentered 0.0050320246593695255 [-0.0047908   0.01621637]
+center_bounded -0.011555471490685055 [-0.04983629  0.02222662]
+center_linear -0.016306830541408225 [-0.05054849  0.01183574]
+interaction 0.004751359050723167 [-0.0152479   0.02414933]
+regional_gain 0.53925817280011 [0.42594216 0.65891898]
+original_vs_retrained -0.0004974183501084853 [-0.00191015  0.00011701]

@@ -1,0 +1,39 @@
+{
+  "checkpoint_sha": {
+    "fourllie_refit": "23fb74957d7139130c367a63dbadc0990580b80beccfe4d559ddd35bf0162d21"
+  },
+  "config": {
+    "alpha": 0.35,
+    "arms": {
+      "fourllie_refit": [
+        true,
+        false
+      ]
+    },
+    "base_sha": "d6c4a9dbf8a0f6819e32c9a5b310efec7c098829b9b3543193debebc224c4b7f",
+    "batch": 32,
+    "cuda": "13.0",
+    "device": "cuda",
+    "epochs": 20,
+    "hardware": "Tesla T4",
+    "lr": 0.0003,
+    "manifest": "8c9c78f100084ce3c130d2dfa885770a691d1d61c9e2c7acf6fe27a80a592ad1",
+    "original_head_sha": "6942701de0debf6d2163c0a0a0d35f0acddcac5fbff7638d3450637eb3e04cfb",
+    "protocol": "sgpr_final_validation_v1",
+    "scale": 0.175,
+    "seed": 3407,
+    "steps": 80,
+    "study": "cross_backbone",
+    "target": "centered pooled RGB residual; mean-restored = centered target + native mean",
+    "threads": 4,
+    "torch": "2.14.1+cu130",
+    "tv": 0.01,
+    "weight_decay": 0.0001
+  },
+  "selected_epoch": {
+    "fourllie_refit": 19
+  },
+  "val_macro_psnr": {
+    "fourllie_refit": 17.751245866948466
+  }
+}

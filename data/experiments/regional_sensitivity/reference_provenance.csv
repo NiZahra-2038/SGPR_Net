@@ -1,0 +1,4 @@
+seed,reference_source,torch,device,hardware,control_hardware
+42,reused_factorial,2.14.1+cu130,cuda,Tesla T4,Tesla T4
+123,reused_factorial,2.14.1+cu130,cuda,Tesla T4,Tesla T4
+3407,reused_factorial,2.14.1+cu130,cuda,Tesla T4,Tesla T4

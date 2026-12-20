@@ -1,0 +1,14 @@
+{
+  "replay": {
+    "backbone": {
+      "macro_psnr_difference": 1.836827223655746e-08,
+      "max_image_psnr_difference": 9.987436371261538e-07
+    },
+    "sgpr_original": {
+      "macro_psnr_difference": -4.835502664946034e-09,
+      "max_image_psnr_difference": 1.2139392673304883e-06
+    }
+  },
+  "sha": "9a891d5dcbbe703bce58992b54d098760e2eb9bfc5eed5c811bdcd48c2c8140d",
+  "training_complete_sha": "49f1a493d93916b90f62366378fca2ae1293355ce7e360d07ada6095f85fe9c2"
+}

@@ -1,0 +1,3 @@
+target_centering 3180 rows; manifest, replay, hashes, macro summaries and bootstrap verified
+cross_backbone 2385 rows; manifest, replay, hashes, macro summaries and bootstrap verified
+profiling: 9 rows; hash and counted-operation arithmetic verified

@@ -1,0 +1,10 @@
+{
+  "replay": {
+    "backbone": {
+      "macro_psnr_difference": 0.0,
+      "max_image_psnr_difference": 7.105427357601002e-15
+    }
+  },
+  "sha": "ca5237815c53c24098707a692c02e71ca058391fc7add7edcbc6499e9e2dc265",
+  "training_complete_sha": "32f21e048a90bfac1df23e21c8d81dbb735720f32eb342a353998b4b752a768a"
+}

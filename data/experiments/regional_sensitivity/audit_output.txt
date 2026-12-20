@@ -1,0 +1,54 @@
+backbone prior max abs metric diff {'psnr': 0.0, 'ssim': 0.0, 'mse': 0.0, 'ambe': 0.0, 'entropy': 0.0, 'gradient_mae': 0.0, 'flat_gradient': 0.0}
+original_regional prior max abs metric diff {'psnr': 0.0, 'ssim': 0.0, 'mse': 0.0, 'ambe': 0.0, 'entropy': 0.0, 'gradient_mae': 0.0, 'flat_gradient': 0.0}
+grid16_alpha035 prior max abs metric diff {'psnr': 0.0, 'ssim': 0.0, 'mse': 0.0, 'ambe': 0.0, 'entropy': 0.0, 'gradient_mae': 0.0, 'flat_gradient': 0.0}
+All seven CSVs cross-checked, reference replay and provenance verified.
+DATASET PSNR
+ arm                backbone  grid16_alpha0175  grid16_alpha035  grid16_alpha070  grid4_alpha035  grid8_alpha035  original_regional
+dataset                                                                                                                           
+LOL_v1            18.183774         18.765952        18.805416        18.822492       18.496942       18.668076          18.804963
+LOL_v2_Real       19.133904         19.746750        19.798108        19.789401       19.437084       19.659566          19.798199
+LOL_v2_Synthetic  19.576586         20.173808        20.205738        20.226375       19.939785       20.154458          20.204939
+LSRW_Huawei       19.109651         19.607464        19.610829        19.624798       19.367964       19.528793          19.611732
+LSRW_Nikon        16.831866         17.120991        17.111981        17.099506       16.977243       17.072007          17.109752
+MACRO DIAGNOSTICS
+                    correction_abs  correction_max  correction_mean  clipping_fraction
+arm                                                                                  
+backbone                 0.000000        0.000000     0.000000e+00           0.000000
+grid16_alpha0175         0.023474        0.071017    -6.237210e-12           0.002141
+grid16_alpha035          0.025677        0.082768     4.718796e-12           0.002203
+grid16_alpha070          0.025092        0.084781     1.500275e-11           0.002046
+grid4_alpha035           0.015535        0.044476     7.721411e-12           0.001545
+grid8_alpha035           0.021751        0.069114    -3.765532e-12           0.001574
+original_regional        0.025663        0.082758     1.742836e-11           0.002197
+MAX OBSERVED
+                   correction_max           correction_mean               clipping_fraction          
+                             min       max             min           max               min       max
+arm                                                                                                 
+backbone                0.000000  0.000000    0.000000e+00  0.000000e+00               0.0  0.000000
+grid16_alpha0175        0.031440  0.114502   -1.401813e-09  1.215893e-09               0.0  0.171206
+grid16_alpha035         0.031748  0.162090   -1.655685e-09  2.302436e-09               0.0  0.186792
+grid16_alpha070         0.028810  0.224064   -1.139663e-09  1.060673e-09               0.0  0.199223
+grid4_alpha035          0.006877  0.132045   -8.002475e-10  1.060673e-09               0.0  0.133631
+grid8_alpha035          0.020926  0.157029   -1.164153e-09  1.832291e-09               0.0  0.180942
+original_regional       0.031532  0.161894   -1.202958e-09  2.017866e-09               0.0  0.186740
+grid4_alpha035 gain over bypass {'psnr': 667, 'ssim': 580}
+grid8_alpha035 gain over bypass {'psnr': 713, 'ssim': 607}
+grid16_alpha0175 gain over bypass {'psnr': 719, 'ssim': 636}
+grid16_alpha070 gain over bypass {'psnr': 723, 'ssim': 627}
+grid16_alpha035 gain over bypass {'psnr': 719, 'ssim': 627}
+DATASET CONTRASTS
+                   grid4_alpha035_minus_ref  grid8_alpha035_minus_ref  grid16_alpha0175_minus_ref  grid16_alpha070_minus_ref  reference_gain
+dataset                                                                                                                                    
+LOL_v1                           -0.308475                 -0.137340                   -0.039464                   0.017075        0.621642
+LOL_v2_Real                      -0.361024                 -0.138541                   -0.051357                  -0.008707        0.664203
+LOL_v2_Synthetic                 -0.265954                 -0.051280                   -0.031930                   0.020637        0.629152
+LSRW_Huawei                      -0.242865                 -0.082036                   -0.003365                   0.013969        0.501178
+LSRW_Nikon                       -0.134738                 -0.039974                    0.009010                  -0.012475        0.280115
+MACRO                            -0.262611                 -0.089834                   -0.023421                   0.006100        0.539258
+BOOTSTRAP REPRODUCED
+         contrast      mean      lo95      hi95  draws
+  grid4_alpha035 -0.262611 -0.312647 -0.214654  10000
+  grid8_alpha035 -0.089834 -0.121307 -0.059504  10000
+grid16_alpha0175 -0.023421 -0.044019 -0.001517  10000
+ grid16_alpha070  0.006100 -0.016830  0.031513  10000
+  reference_gain  0.539258  0.423027  0.662074  10000

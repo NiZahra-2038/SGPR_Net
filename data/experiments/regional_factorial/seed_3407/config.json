@@ -1,0 +1,38 @@
+{
+  "alpha": 0.35,
+  "arms": {
+    "bounded_centered": [
+      true,
+      true
+    ],
+    "bounded_uncentered": [
+      true,
+      false
+    ],
+    "linear_centered": [
+      false,
+      true
+    ],
+    "linear_uncentered": [
+      false,
+      false
+    ]
+  },
+  "backbone": "1929ea40d6100c5560c9980401148cf969e331c83b63f089693bc30a05e945f1",
+  "batch": 32,
+  "cuda": "13.0",
+  "device": "cuda",
+  "epochs": 20,
+  "hardware": "Tesla T4",
+  "lr": 0.0003,
+  "manifest": "8c9c78f100084ce3c130d2dfa885770a691d1d61c9e2c7acf6fe27a80a592ad1",
+  "original_head": "6942701de0debf6d2163c0a0a0d35f0acddcac5fbff7638d3450637eb3e04cfb",
+  "protocol": "regional_constraint_v1",
+  "scale": 0.175,
+  "seed": 3407,
+  "steps": 80,
+  "target": "original centered pooled shared RGB",
+  "torch": "2.14.1+cu130",
+  "tv": 0.01,
+  "weight_decay": 0.0001
+}

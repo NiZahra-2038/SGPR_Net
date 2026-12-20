@@ -1,0 +1,58 @@
+{
+  "arms": {
+    "grid16_alpha0175": [
+      16,
+      0.175
+    ],
+    "grid16_alpha035": [
+      16,
+      0.35
+    ],
+    "grid16_alpha070": [
+      16,
+      0.7
+    ],
+    "grid4_alpha035": [
+      4,
+      0.35
+    ],
+    "grid8_alpha035": [
+      8,
+      0.35
+    ]
+  },
+  "backbone": "85b110e92ffd50bdde8c9a441c40633547a9a35c67ab102f4971be33665a96dd",
+  "batch": 32,
+  "control": {
+    "epoch": 19,
+    "path": "/content/drive/MyDrive/New_LLIE_Research/SGPR_Regional_Constraint_Ablation_v1/seed_42/bounded_centered_best.pt",
+    "runtime": {
+      "cuda": "13.0",
+      "device": "cuda",
+      "hardware": "Tesla T4",
+      "torch": "2.14.1+cu130"
+    },
+    "sha": "fb908862f7690d56af83b8c9ec1f6967ead9320cd9f935bc2e62a80333b8056a",
+    "val_macro_psnr": 19.789017287147995
+  },
+  "cuda": "13.0",
+  "device": "cuda",
+  "epochs": 20,
+  "fresh_arms": [
+    "grid4_alpha035",
+    "grid8_alpha035",
+    "grid16_alpha0175",
+    "grid16_alpha070"
+  ],
+  "hardware": "Tesla T4",
+  "lr": 0.0003,
+  "manifest": "8c9c78f100084ce3c130d2dfa885770a691d1d61c9e2c7acf6fe27a80a592ad1",
+  "original_head": "1370ece435a697ac262131012e81c67f16818f77a90ead410ac6b5f3809b0b6c",
+  "protocol": "regional_grid_alpha_sensitivity_v1",
+  "seed": 42,
+  "steps": 80,
+  "target": "original centered pooled targets; hierarchical avg pooling for 4/8",
+  "torch": "2.14.1+cu130",
+  "tv": "0.01 * grid/16",
+  "weight_decay": 0.0001
+}

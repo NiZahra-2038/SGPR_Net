@@ -1,0 +1,23 @@
+{
+  "config": {
+    "device": {
+      "cuda": "13.0",
+      "device": "cuda",
+      "hardware": "Tesla T4",
+      "threads": 4,
+      "torch": "2.14.1+cu130"
+    },
+    "four": "5d9b6f8efba7e206bbeb181c0b1f7eef1ee52e546e9ae6b5c7fcad3d4ead1ccc",
+    "manifest": "8c9c78f100084ce3c130d2dfa885770a691d1d61c9e2c7acf6fe27a80a592ad1",
+    "repeats": 20,
+    "sgpr_backbone": "85b110e92ffd50bdde8c9a441c40633547a9a35c67ab102f4971be33665a96dd",
+    "sgpr_head": "1370ece435a697ac262131012e81c67f16818f77a90ead410ac6b5f3809b0b6c",
+    "sizes": [
+      128,
+      256,
+      512
+    ],
+    "warmup": 5
+  },
+  "sha": "2b16c7008f8815f6b18b256ac803b402ca21a2336124adce2173b9ca4886192f"
+}

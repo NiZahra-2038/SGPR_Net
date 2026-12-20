@@ -1,0 +1,58 @@
+{
+  "checkpoint_sha": {
+    "bounded_centered": "f768a3e44006de03e519160b0cb701ac3affa5c28d30fbb5a246c72713f9ab20",
+    "bounded_uncentered": "e7f21b8696d920716f89f12ccf0a6446df78cca9027427b9f4fd41fece3dcfef",
+    "linear_centered": "0479cbfa41eef32009739b02cffd34ea66ad39241ffa81ce3ab2c6dd4bbdcf93",
+    "linear_uncentered": "eb3c4ed998bbf7b0d7a2a3b3071d3f3636a6e4df60c424735949739628cb8a63"
+  },
+  "config": {
+    "alpha": 0.35,
+    "arms": {
+      "bounded_centered": [
+        true,
+        true
+      ],
+      "bounded_uncentered": [
+        true,
+        false
+      ],
+      "linear_centered": [
+        false,
+        true
+      ],
+      "linear_uncentered": [
+        false,
+        false
+      ]
+    },
+    "backbone": "1929ea40d6100c5560c9980401148cf969e331c83b63f089693bc30a05e945f1",
+    "batch": 32,
+    "cuda": "13.0",
+    "device": "cuda",
+    "epochs": 20,
+    "hardware": "Tesla T4",
+    "lr": 0.0003,
+    "manifest": "8c9c78f100084ce3c130d2dfa885770a691d1d61c9e2c7acf6fe27a80a592ad1",
+    "original_head": "6942701de0debf6d2163c0a0a0d35f0acddcac5fbff7638d3450637eb3e04cfb",
+    "protocol": "regional_constraint_v1",
+    "scale": 0.175,
+    "seed": 3407,
+    "steps": 80,
+    "target": "original centered pooled shared RGB",
+    "torch": "2.14.1+cu130",
+    "tv": 0.01,
+    "weight_decay": 0.0001
+  },
+  "selected_epoch": {
+    "bounded_centered": 19,
+    "bounded_uncentered": 16,
+    "linear_centered": 19,
+    "linear_uncentered": 16
+  },
+  "val_macro_psnr": {
+    "bounded_centered": 19.82906355611508,
+    "bounded_uncentered": 19.842170689230734,
+    "linear_centered": 19.83431989883704,
+    "linear_uncentered": 19.843884754287217
+  }
+}
